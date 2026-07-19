@@ -37,7 +37,14 @@ While this space holds countless experiments, it has been the incubator for seve
 
 ### ⚙️ Developer Activity
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vallabhatech&show_icons=true&theme=radium&hide_border=true&bg_color=0D1117" alt="GitHub Stats" />
+  
+  <a href="https://github-stats-extended.vercel.app/api?username=vallabhatech&rank_icon=percentile&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage,prs_commented,prs_reviewed,issues_commented&show_icons=true&include_all_commits=true&theme=dark">
+    <img
+      src="https://github-stats-extended.vercel.app/api?username=vallabhatech&rank_icon=percentile&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage,prs_commented,prs_reviewed,issues_commented&show_icons=true&include_all_commits=true&theme=dark"
+      alt="GitHub Stats"
+    />
+  </a>
+</p>
 </div>
 
 ---
