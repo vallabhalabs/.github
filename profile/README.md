@@ -10,6 +10,7 @@
 [![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)](#)
 
 *Where concepts are stress-tested, architectures are forged, and AI meets real-world application.*
+*Engineering the unnecessary until it becomes necessary*
 
 </div>
 
